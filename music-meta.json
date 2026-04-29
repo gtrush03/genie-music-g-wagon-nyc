@@ -1,0 +1,12 @@
+{
+  "title": "G Wagon NYC",
+  "description": "Punchy East Coast rap braggadocio rolling through Manhattan over Storch-style Rhodes and 808s.",
+  "music_prompt": "Early-2000s East Coast hip-hop with cinematic Scott Storch-style production, 92 BPM, F minor. Warm Rhodes electric piano chord stabs, melodic minor-key piano lead, deep 808 sub-bass on 1 and 3, crisp punchy snare with light reverb tail, fast hi-hat rolls, cinematic orchestral string stabs, vinyl crackle. Confident menacing male East Coast rap vocal, monotone delivery with internal rhymes, no autotune, slight room verb. [Intro 0:00-0:08] synth swell + 808 drop, [Verse 1 0:08-0:50] full beat, [Hook 0:50-1:18] melodic synth-forward chant, [Verse 2 1:18-2:00] full beat, [Hook 2:00-2:28] full beat, [Breakdown 2:28-2:48] Rhodes only + ad-libs no drums, [Final Hook 2:48-3:15] full beat, [Outro 3:15-3:30] synth swell out. Tape glue master, vintage hip-hop mix.",
+  "cover_prompt": "Black Mercedes G Wagon parked on a wet Manhattan street at night, Brooklyn Bridge and skyline glowing in the background, neon reflections on asphalt, cinematic 35mm film grain, deep blacks with warm gold highlights, moody noir composition, no text, no logos, no faces, no watermarks, square format, high contrast for legibility under overlay text",
+  "tags": {
+    "genre": "East Coast hip-hop / rap",
+    "tempo": "92 BPM",
+    "key": "F minor",
+    "vocals": "confident male East Coast rap, monotone, internal rhymes"
+  }
+}
